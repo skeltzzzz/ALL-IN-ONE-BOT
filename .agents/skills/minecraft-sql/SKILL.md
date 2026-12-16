@@ -5,7 +5,20 @@ description: Implemente consultas SQL, esquemas e migrações para dados de plug
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:272b34ec8d1b7f90b499d07f316972201df73faeec4fa99605dcaf7315af16dd -->
+
 # SQL para sistemas Minecraft
+
+## Como e quando usar
+
+- **Quando usar:** Quer esquema, consulta ou migração SQL para dados do plugin.
+- **Quando não usar como principal:** Ainda precisa escolher uma estratégia de persistência; prefira [minecraft-data-storage](../minecraft-data-storage/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie uma tabela SQLite de progresso com chave por jogador e missão.” Se o agente aceitar invocação explícita, use `$minecraft-sql`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique banco, versão, driver e volume antes de escolher sintaxe; SQLite e MySQL não são intercambiáveis em `UPSERT`, tipos ou controle de concorrência. Use parâmetros nas consultas e transações para operações que precisam permanecer consistentes.
 - Defina chave estável, restrições, índices usados pelas consultas e migração versionada. Não armazene conexão ou transação aberta durante interação de jogador. Faça I/O fora da thread de jogo e volte ao contexto correto antes de alterar mundo ou inventário.

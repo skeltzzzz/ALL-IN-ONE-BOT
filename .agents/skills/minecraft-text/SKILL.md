@@ -5,7 +5,20 @@ description: Formate mensagens, cores, componentes e traduções em Minecraft Ja
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:f60c5acec719de4b1a9770e52dd167c45ff635584e128473d5eec76a67e6050f -->
+
 # Cores e texto
+
+## Como e quando usar
+
+- **Quando usar:** Quer formatar, colorir ou traduzir componentes e mensagens.
+- **Quando não usar como principal:** Quer construir layout e interação de inventário; prefira [minecraft-menus](../minecraft-menus/SKILL.md).
+- **Como usar:** peça, por exemplo: “Formate uma mensagem Paper com nome do jogador sem interpretar tags.” Se o agente aceitar invocação explícita, use `$minecraft-text`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique canal (chat, título, lore, placa ou comando), edição, versão e API. Componentes Adventure/MiniMessage, códigos legados `§` e `rawtext` Bedrock são formatos distintos; confirme a sintaxe aceita pelo campo específico.
 - No Paper com Adventure, use componentes e MiniMessage para texto controlado; use placeholders não interpretados para nomes e conteúdo de jogadores. Não concatene entrada não confiável em uma string que será interpretada como tags.

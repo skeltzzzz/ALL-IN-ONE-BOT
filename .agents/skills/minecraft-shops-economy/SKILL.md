@@ -5,7 +5,20 @@ description: Implemente lojas, preços, compras e recompensas econômicas para s
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:ede503fef0d0b389986ea25d4f926f7c49c1a5c6d3fc507489dc0408a6ceb51e -->
+
 # Lojas e economia
+
+## Como e quando usar
+
+- **Quando usar:** Quer loja de preço definido com validação de compra.
+- **Quando não usar como principal:** Precisa de leilão ou venda de item entre jogadores; prefira [minecraft-auctions-trading](../minecraft-auctions-trading/SKILL.md).
+- **Como usar:** peça, por exemplo: “Projete uma loja de materiais com saldo e inventário revalidados.” Se o agente aceitar invocação explícita, use `$minecraft-shops-economy`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique provedor, versão, moeda, regras de arredondamento, preço, quantidade e suporte a operações de depósito/saque. Modele dinheiro com a precisão exigida pelo provedor; evite somas repetidas em ponto flutuante sem política de arredondamento.
 - Na confirmação, releia preço, permissão, saldo, estoque e espaço. Desabilite cliques duplicados por jogador e produto enquanto uma operação estiver pendente; isso melhora a UX, mas não substitui idempotência persistente.

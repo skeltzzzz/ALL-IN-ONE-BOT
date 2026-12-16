@@ -5,7 +5,20 @@ description: Desenvolva plugins Java para Paper, Spigot ou Bukkit, com eventos, 
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:61a1cf4bec91322e9c3f1dbb160631406a4c31ac8d46e11b08a0abecbc587fe0 -->
+
 # Plugins Paper, Spigot e Bukkit
+
+## Como e quando usar
+
+- **Quando usar:** Quer implementar ou corrigir um plugin para Paper, Spigot ou Bukkit.
+- **Quando não usar como principal:** O projeto é um mod Fabric ou NeoForge; prefira [minecraft-java-mods](../minecraft-java-mods/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie um plugin Paper com comando e listener para a versão informada.” Se o agente aceitar invocação explícita, use `$minecraft-paper-plugins`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Leia dependências, descritor do plugin, versão Java e convenções existentes. Identifique a API exata: Paper pode oferecer recursos não disponíveis no Spigot/Bukkit. Não misture plugin de servidor com mod de cliente ou add-on Bedrock.
 - Registre comandos, permissões e listeners nos pontos exigidos pelo projeto e pela versão; trate configuração ausente e desligamento. Evite manter referências de jogador após desconexão quando um UUID basta.

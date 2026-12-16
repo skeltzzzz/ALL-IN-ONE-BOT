@@ -5,7 +5,20 @@ description: Implemente scoreboards, boss bars e HUDs de plugins Minecraft com a
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:34be0fc03b67145715744e094890c1ee1999668be704c5ece842f5019923cdf8 -->
+
 # Scoreboards e HUD de servidor
+
+## Como e quando usar
+
+- **Quando usar:** Quer exibir informações em scoreboard, boss bar ou HUD.
+- **Quando não usar como principal:** Quer ordenar e persistir pontuações de um ranking; prefira [minecraft-leaderboards](../minecraft-leaderboards/SKILL.md).
+- **Como usar:** peça, por exemplo: “Mostre uma pontuação por jogador no HUD do meu servidor Paper.” Se o agente aceitar invocação explícita, use `$minecraft-scoreboards-hud`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Defina os dados e seu público: informação global, equipe ou visão individual. Identifique a API, versão e outros plugins que manipulam scoreboard, tab list ou boss bars; determine quem possui cada objeto e como restaurá-lo ao terminar.
 - Atualize apenas quando o estado mudar ou com intervalo adequado. Evite recriar toda a interface a cada tick e limpe tarefas e referências no fechamento ou desconexão. Respeite as regras de thread e limites de tamanho do protocolo/API alvo.

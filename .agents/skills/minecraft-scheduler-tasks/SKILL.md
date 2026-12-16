@@ -5,7 +5,20 @@ description: Implemente tarefas agendadas, timers e trabalho assíncrono em plug
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:e1f7fd035ca3ba21fbbd6285f875a392f61d88ae1125b0ded95ad244ebd1c257 -->
+
 # Tarefas e temporizadores
+
+## Como e quando usar
+
+- **Quando usar:** Quer agendar tarefas ou separar I/O de operações de jogo.
+- **Quando não usar como principal:** O problema é apenas registrar um listener de evento; prefira [minecraft-event-api](../minecraft-event-api/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie uma contagem no Paper e cancele-a no desligamento.” Se o agente aceitar invocação explícita, use `$minecraft-scheduler-tasks`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Defina dono, início, intervalo, cancelamento, unidade de tempo e comportamento no desligamento. Em agendamento por ticks, 20 ticks correspondem a um segundo apenas à taxa de 20 TPS; não use ticks como relógio de calendário sem justificar.
 - No Paper tradicional, mantenha operações Bukkit que exigem thread principal no agendador apropriado; use execução assíncrona para I/O e retorne antes de acessar estado de jogo. Não acesse entidades ou mundo assincronamente apenas porque a tarefa é mais rápida.

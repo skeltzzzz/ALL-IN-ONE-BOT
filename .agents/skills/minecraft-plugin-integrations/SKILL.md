@@ -5,7 +5,20 @@ description: Integre plugins Minecraft com provedores de permissões, economia e
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:066a4f9de59586608109962f49770d65ca10a3904d45d309e6070b97c46f7a71 -->
+
 # Integrações de plugins
+
+## Como e quando usar
+
+- **Quando usar:** Quer integrar APIs de outros plugins de Minecraft.
+- **Quando não usar como principal:** A integração é um serviço HTTP próprio fora do servidor; prefira [minecraft-backend](../minecraft-backend/SKILL.md).
+- **Como usar:** peça, por exemplo: “Integre economia opcional sem quebrar quando o provedor estiver ausente.” Se o agente aceitar invocação explícita, use `$minecraft-plugin-integrations`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique o plugin e a versão de cada API, seu ciclo de vida e a necessidade real da integração. Declare dependência obrigatória ou opcional conforme o descritor e o comportamento exigido; uma API presente na compilação não garante um provedor ativo no servidor.
 - Verifique presença, estado e provedor antes de usar uma integração opcional; mantenha tipos da API opcional isolados para evitar erros de carregamento quando ela faltar. Em desativação ou recarga do provedor, não continue usando referência inválida.

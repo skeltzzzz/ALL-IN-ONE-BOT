@@ -5,7 +5,20 @@ description: Crie ideias detalhadas e implementáveis de plugins, modos e sistem
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:2d7da68f28f005653a74d9c83167900ba3a7768f9e52d7ed07fa1b529e61d8fd -->
+
 # Ideias de plugins e sistemas
+
+## Como e quando usar
+
+- **Quando usar:** Quer ideias originais ou transformar uma ideia em proposta de sistema.
+- **Quando não usar como principal:** O pedido exige corrigir um bug já identificado no código; prefira [minecraft-paper-plugins](../minecraft-paper-plugins/SKILL.md).
+- **Como usar:** peça, por exemplo: “Sugira três sistemas originais de exploração para meu servidor.” Se o agente aceitar invocação explícita, use `$minecraft-plugin-ideas`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique o público, edição, versão, estilo de servidor, duração de sessão e restrições de implementação. Se o usuário pedir apenas ideias, não escreva um plugin inteiro; proponha opções distintas que caibam no contexto.
 - Para cada ideia, descreva objetivo do jogador, ciclo de interação, entrada e saída, progressão, recompensa, limite contra exploração e por que o sistema combina com o servidor. Diferencie inovação de simples troca de tema.

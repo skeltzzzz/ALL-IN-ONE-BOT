@@ -5,7 +5,20 @@ description: Implemente itens e habilidades personalizadas para plugins Paper, i
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:147fa1188a47d6063b32edac54a481a8b09b3d10310683962862cd9582f7cac2 -->
+
 # Itens personalizados em plugins Paper
+
+## Como e quando usar
+
+- **Quando usar:** Quer identificar e programar comportamento de itens em plugin Paper.
+- **Quando não usar como principal:** O objetivo é somente desenhar a imagem de um item; prefira [minecraft-texture-design](../minecraft-texture-design/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie uma chave de portal Paper identificada por dados persistentes.” Se o agente aceitar invocação explícita, use `$minecraft-custom-items`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Confirme a versão de Minecraft e Paper e o projeto de resource pack. Separe identidade e comportamento do item de sua aparência: nome, lore ou material isolados podem coincidir com outros itens.
 - Identifique o item com uma chave PDC sob o namespace do plugin, verificando também o tipo e valor. Dados persistentes não são autenticação: valide permissão, contexto, posse e cooldown no servidor, inclusive quando outro plugin altera ou copia itens.

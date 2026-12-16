@@ -5,7 +5,20 @@ description: Implemente menus de inventário no Paper ou formulários na Script 
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:a9150c4badb3830000b13f2879467b7e2384547ac749d7d35230886a9bc964f3 -->
+
 # Menus de Minecraft
+
+## Como e quando usar
+
+- **Quando usar:** Quer construir menus de inventário ou formulários para jogadores.
+- **Quando não usar como principal:** O pedido é apenas registrar um comando sem interface; prefira [minecraft-plugin-commands](../minecraft-plugin-commands/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie um menu Paper de viagens no estilo visual salvo para a versão alvo.” Se o agente aceitar invocação explícita, use `$minecraft-menus`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Confirme edição, versão e tecnologia: inventário e eventos no Paper são diferentes de formulários `@minecraft/server-ui` no Bedrock. Não prometa que uma solução de uma plataforma funciona na outra.
 - No Paper, identifique o inventário por `InventoryHolder` próprio, não pelo título. Trate cliques, arrasto, shift-click, teclas numéricas e inventário inferior para evitar mover ou duplicar itens; valide permissão e estado no momento da ação. Separe estado de cada jogador, feche ou limpe sessões e respeite a thread da API.

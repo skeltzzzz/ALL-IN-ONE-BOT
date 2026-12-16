@@ -5,7 +5,20 @@ description: Projete persistência de perfis, economia e progresso para plugins 
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:dda9d9019341ba7efb3e5f5d42abe38c7433f73f3a826db1060412dbd8457fd0 -->
+
 # Dados e persistência
+
+## Como e quando usar
+
+- **Quando usar:** Precisa escolher persistência e ciclo de vida dos dados do plugin.
+- **Quando não usar como principal:** Quer apenas o desenho de uma consulta SQL específica; prefira [minecraft-sql](../minecraft-sql/SKILL.md).
+- **Como usar:** peça, por exemplo: “Projete como salvar perfis e restaurá-los após reinício do servidor.” Se o agente aceitar invocação explícita, use `$minecraft-data-storage`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique dados, volume, frequência de escrita, número de servidores e exigências de recuperação. Use UUID para identificar jogadores e IDs estáveis para partidas, missões e transações. Escolha arquivo, SQLite ou banco externo conforme o uso; não presuma que um armazenamento local é compartilhado entre servidores.
 - Descreva schema, restrições únicas, versão e migração antes da implementação. Valide configurações, trabalhe com consultas parametrizadas e mantenha credenciais fora de arquivos distribuídos. Faça backup e teste restauração antes de alterar dados existentes.

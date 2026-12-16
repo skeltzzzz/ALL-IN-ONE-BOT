@@ -5,7 +5,20 @@ description: Implemente lógica de minigames, partidas, classes, recompensas, co
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:f12dc4424740dfda00c2f7362c9e90878395807c6a277247c53f767184b2ddac -->
+
 # Lógica de jogo e minigames
+
+## Como e quando usar
+
+- **Quando usar:** Precisa modelar fases, estado ou regras centrais de minigame.
+- **Quando não usar como principal:** O pedido é somente uma ideia sem implementar regras; prefira [minecraft-plugin-ideas](../minecraft-plugin-ideas/SKILL.md).
+- **Como usar:** peça, por exemplo: “Modele espera, partida e encerramento de uma arena de equipes.” Se o agente aceitar invocação explícita, use `$minecraft-game-logic`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique plataforma, autoridade do servidor, participantes, limites e dados persistentes. Modele fases explícitas, como espera, preparação, partida e encerramento, com transições e condições de entrada/saída.
 - Separe estado por partida e por jogador; trate desconexão, reconexão, desistência, morte, empate e reinício. Cancele tarefas e remova referências de sessão quando a partida termina.

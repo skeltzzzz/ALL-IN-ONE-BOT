@@ -5,7 +5,20 @@ description: Configure e mantenha servidores Minecraft Java ou Bedrock, backups,
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:75503480f781d4dfa4c8dac63890e6fc1ac411eb7dd5306df90cd2f6e3b07f63 -->
+
 # Administração de servidores
+
+## Como e quando usar
+
+- **Quando usar:** Quer operar, atualizar ou recuperar um servidor Minecraft.
+- **Quando não usar como principal:** Quer desenvolver a lógica interna de um plugin; prefira [minecraft-paper-plugins](../minecraft-paper-plugins/SKILL.md).
+- **Como usar:** peça, por exemplo: “Planeje um backup e restauração para o servidor Java informado.” Se o agente aceitar invocação explícita, use `$minecraft-server-admin`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique edição, versão, software, hospedagem, rede e plugins/mods. Faça inventário de configurações e dependências antes de alterar o servidor; não misture binários ou arquivos de configuração entre plataformas.
 - Planeje backups consistentes de mundos e configurações, teste a restauração e documente onde ficam os dados. Para migração, valide primeiro em cópia; confira versão de Java, compatibilidade de plugins e alterações de formato.

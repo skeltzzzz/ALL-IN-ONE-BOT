@@ -5,7 +5,20 @@ description: Projete validações de ações e detecção de comportamento anôm
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:03784a10591e1d88d49dd174a4b55828530eca2101ed6005b4494f3acee5d650 -->
+
 # Validação e detecção
+
+## Como e quando usar
+
+- **Quando usar:** Precisa validar ações do cliente ou investigar detecção de anomalias.
+- **Quando não usar como principal:** O objetivo é diagnosticar lag sem análise de comportamento; prefira [minecraft-testing-performance](../minecraft-testing-performance/SKILL.md).
+- **Como usar:** peça, por exemplo: “Avalie uma detecção de movimento considerando teleporte e latência.” Se o agente aceitar invocação explícita, use `$minecraft-anticheat`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique versão, edição, proxy, latência e mecânicas permitidas. Comece validando no servidor autorização, distância, alvo e estado de ações que o próprio plugin executa; entrada do cliente é uma solicitação, não prova de resultado.
 - Para detecção, registre evidências e condições observáveis e diferencie sinal de decisão. Movimentos de plugins, knockback, lag e correção de posição podem parecer anomalias; calibre em ambiente representativo e permita revisão humana quando aplicável.

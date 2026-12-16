@@ -5,7 +5,20 @@ description: Implemente eventos, tarefas e estado usando Script API de Minecraft
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:728c25335d3b6421c81ac84dc73eac6895a4717ecde9a392effc6e491b3f9938 -->
+
 # Script API Bedrock
+
+## Como e quando usar
+
+- **Quando usar:** Precisa programar eventos ou tarefas com a Script API Bedrock.
+- **Quando não usar como principal:** Quer somente texturas sem programação de comportamento; prefira [minecraft-resource-packs](../minecraft-resource-packs/SKILL.md).
+- **Como usar:** peça, por exemplo: “Mostre como reagir ao primeiro spawn por entrada na versão Bedrock alvo.” Se o agente aceitar invocação explícita, use `$minecraft-bedrock-scripting`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Confirme versão do jogo, módulos `@minecraft/server` e recursos estáveis ou preview declarados no manifest. Eventos, permissões e fases de inicialização mudam; verifique a API da versão instalada em vez de copiar números de versões de outro pack.
 - Diferencie eventos antes/depois da ação e contextos que permitem ou restringem mutações. Quando a API exigir reagendamento, use os mecanismos documentados para a fase e confira novamente validade de jogador e entidade.

@@ -5,7 +5,20 @@ description: Planeje construções, paletas de blocos e layouts de mundos em Min
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:d1fdfd9c58fc6592a1d1a3a6b8e79c76a810f48a9c23de5dd5ab8e1cb9d9f8c3 -->
+
 # Construção e paletas
+
+## Como e quando usar
+
+- **Quando usar:** Quer plantas, blocos ou paletas para construir no jogo.
+- **Quando não usar como principal:** O pedido é modelar e exportar um item 3D; prefira [minecraft-models](../minecraft-models/SKILL.md).
+- **Como usar:** peça, por exemplo: “Planeje uma torre de madeira 9×9 para a edição e versão informadas.” Se o agente aceitar invocação explícita, use `$minecraft-building`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Peça ou infira tema, escala, bioma, versão, dimensões e finalidade; diferencie decoração de requisitos funcionais como circulação, iluminação e acesso de mobs.
 - Entregue planta por camadas ou coordenadas relativas, dimensões externas, materiais e ordem de construção. Indique quais blocos são estruturais e quais podem ser trocados, incluindo orientação de escadas e lajes quando importar.

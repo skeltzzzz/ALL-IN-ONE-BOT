@@ -5,7 +5,20 @@ description: Projete APIs e serviços backend para plugins Minecraft, incluindo 
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:28a9e40f4cc0e43a5c516b2da1d9908b7113b9ce6839f1632555534924d1c924 -->
+
 # Backend para servidores Minecraft
+
+## Como e quando usar
+
+- **Quando usar:** Precisa conectar um plugin a uma API ou serviço externo.
+- **Quando não usar como principal:** O trabalho é apenas uma consulta local de banco; prefira [minecraft-sql](../minecraft-sql/SKILL.md).
+- **Como usar:** peça, por exemplo: “Projete uma API para registrar resultados de partidas com idempotência.” Se o agente aceitar invocação explícita, use `$minecraft-backend`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Defina contratos de requisição e resposta, identidade do servidor, timeout, limites e dono dos dados. Separe autenticação de servidor, conta de jogador e permissões de jogo; não exponha chaves em cliente ou configuração distribuída publicamente.
 - Faça I/O remoto fora da thread de jogo e retorne ao scheduler correto antes de alterar entidades. Trate timeout, indisponibilidade e desligamento; limites de fila e retry devem evitar trabalho ilimitado.

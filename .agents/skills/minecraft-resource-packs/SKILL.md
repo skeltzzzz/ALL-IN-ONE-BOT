@@ -5,7 +5,20 @@ description: Crie ou migre resource packs Java e Bedrock para texturas, modelos,
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:0c28aced53b9ed5aa498d5badce1cb1801e7b2a4fef456029a762df17e190850 -->
+
 # Pacotes de recursos
+
+## Como e quando usar
+
+- **Quando usar:** Quer empacotar texturas, sons, modelos ou traduções.
+- **Quando não usar como principal:** Quer somente programar um evento de plugin; prefira [minecraft-event-api](../minecraft-event-api/SKILL.md).
+- **Como usar:** peça, por exemplo: “Organize um resource pack Bedrock para a versão que eu informar.” Se o agente aceitar invocação explícita, use `$minecraft-resource-packs`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Confirme edição, versão e objetivo. Java usa estrutura e metadados de resource pack próprios; Bedrock usa manifest e organização próprios. Conversão exige mapear formatos e recursos, não apenas renomear pastas.
 - Identifique o caminho e o identificador original do recurso, dimensões de textura, transparência e regras de animação da versão. Para fontes, sons e traduções, preserve chaves e ordem de resolução exigidas pela plataforma.

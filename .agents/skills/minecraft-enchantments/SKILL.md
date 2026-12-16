@@ -5,7 +5,20 @@ description: Implemente e configure encantamentos e efeitos personalizados em Mi
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:40a86effb835ae6cdbd1c32c534a782b9c4b7e773904ef030e8a3679e228d068 -->
+
 # Encantamentos e efeitos
+
+## Como e quando usar
+
+- **Quando usar:** Quer encantamentos ou efeitos vinculados a encantamentos.
+- **Quando não usar como principal:** Precisa de uma habilidade geral sem relação com encantamentos; prefira [minecraft-combat-abilities](../minecraft-combat-abilities/SKILL.md).
+- **Como usar:** peça, por exemplo: “Projete um efeito de ferramenta verificando a API e a versão Paper.” Se o agente aceitar invocação explícita, use `$minecraft-enchantments`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique edição, versão, loader e objetivo: encantamento vanilla, dados de datapack ou efeito implementado pelo plugin são caminhos distintos. Lore e nome por si só não registram um encantamento nem são uma identidade confiável.
 - Para Paper, confirme a API de registry e a fase suportada pela versão. A documentação atual exige mutações de registries no bootstrap de plugins Paper; não tente registrar conteúdos arbitrariamente durante `onEnable` ou em Spigot presumindo a mesma API.

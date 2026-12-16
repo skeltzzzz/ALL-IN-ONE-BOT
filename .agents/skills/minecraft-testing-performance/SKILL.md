@@ -5,7 +5,20 @@ description: Teste e diagnostique desempenho de servidores, plugins, mods, coman
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:057d3a998b4274411c3cc86f7bde4d72c3663194dff468c987a1544bec310efa -->
+
 # Testes e desempenho
+
+## Como e quando usar
+
+- **Quando usar:** Quer investigar TPS, tempo de tick ou desempenho de servidor.
+- **Quando não usar como principal:** Precisa apenas de teste unitário de uma regra de plugin; prefira [minecraft-plugin-testing](../minecraft-plugin-testing/SKILL.md).
+- **Como usar:** peça, por exemplo: “Ajude a analisar um perfil spark coletado durante o lag.” Se o agente aceitar invocação explícita, use `$minecraft-testing-performance`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Registre edição, versão, loader/servidor, ambiente, carga, configurações e passos para reproduzir. Estabeleça uma linha de base e altere uma variável por vez; TPS, tempo por tick, memória e latência medem problemas diferentes.
 - Em Java com Paper e uma versão compatível de spark, capture perfil durante o problema e analise tarefas, entidades, chunks e plugins antes de recomendar mudanças. Não suponha que aumentar RAM ou desativar recursos resolve a causa.

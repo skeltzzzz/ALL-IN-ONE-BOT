@@ -5,7 +5,20 @@ description: Investigue mecânicas de jogo, sobrevivência, combate, mobs, itens
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:3318a69cbd5ffd977d8720e576ea0eab38d42c4d9d15e3167be4bccc66cf5a9f -->
+
 # Mecânicas e sobrevivência
+
+## Como e quando usar
+
+- **Quando usar:** Quer explicar mecânicas de sobrevivência ou regras do jogo.
+- **Quando não usar como principal:** Precisa implementar código de plugin para alterar essas regras; prefira [minecraft-paper-plugins](../minecraft-paper-plugins/SKILL.md).
+- **Como usar:** peça, por exemplo: “Explique os requisitos de spawn para a edição e versão que eu informar.” Se o agente aceitar invocação explícita, use `$minecraft-gameplay`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique edição, versão, dificuldade, modo e regras relevantes antes de calcular taxas ou recomendar uma mecânica. As versões Java e Bedrock podem divergir em desova, combate, aldeões e geração.
 - Separe regra confirmada de hipótese; detalhe pré-requisitos mensuráveis, limites e resultado esperado. Para uma farm, considere carregamento de chunks, distância do jogador, limites de mobs e condições de luz específicas da edição.

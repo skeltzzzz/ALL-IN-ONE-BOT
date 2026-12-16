@@ -5,7 +5,20 @@ description: Crie e depure comandos, seletores, scoreboards e funções para Min
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:7a20c5d8255736618cca3f7ff9949eacca0ce4bd7a7bd9ea5aa898a45b975075 -->
+
 # Comandos e scoreboards
+
+## Como e quando usar
+
+- **Quando usar:** Quer usar comandos, seletores ou scoreboards do jogo.
+- **Quando não usar como principal:** Precisa registrar um comando Java de plugin; prefira [minecraft-plugin-commands](../minecraft-plugin-commands/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie comandos de scoreboard para a edição e versão que eu informar.” Se o agente aceitar invocação explícita, use `$minecraft-commands`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Determine edição, versão, executor, dimensão, permissões e local de execução: chat, bloco de comando ou função. Em arquivos de função, use a sintaxe exigida pelo formato, sem assumir que um comando de Java funciona no Bedrock.
 - Explique seleção de alvos, contexto de posição e executor antes de usar `execute`; evite seletores globais sem necessidade. Apresente comandos na ordem de instalação, execução e limpeza, junto com resultado esperado.

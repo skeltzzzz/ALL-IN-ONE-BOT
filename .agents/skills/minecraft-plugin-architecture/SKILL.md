@@ -5,7 +5,20 @@ description: Estruture plugins Paper, Spigot ou Bukkit em serviços, listeners e
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:7cd04d92fe401b0eabf2ef203fbe551a8a555117b19d593e90519da4ad342148 -->
+
 # Arquitetura de plugins de servidor
+
+## Como e quando usar
+
+- **Quando usar:** Quer separar serviços, listeners e ciclo de vida de plugin.
+- **Quando não usar como principal:** Precisa apenas registrar um comando específico; prefira [minecraft-plugin-commands](../minecraft-plugin-commands/SKILL.md).
+- **Como usar:** peça, por exemplo: “Organize este plugin Paper em serviços e adaptadores de dados.” Se o agente aceitar invocação explícita, use `$minecraft-plugin-architecture`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Examine a API alvo, versão do servidor, Java, build, descritor e padrão já adotado. Não transforme um projeto pequeno em uma estrutura complexa sem necessidade; mantenha um ponto claro de composição em `onEnable` e liberação em `onDisable`.
 - Faça listeners e comandos traduzirem entradas da API para serviços de domínio. Serviços recebem dependências explícitas; armazenamento e integrações externas ficam atrás de interfaces pequenas. Não use `Player` ou `Inventory` como chave persistente: prefira UUID e identificadores do domínio.

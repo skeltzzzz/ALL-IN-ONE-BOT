@@ -5,7 +5,20 @@ description: Modele blocos, itens e entidades Minecraft com Blockbench, texturas
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:40493bc7d3f2e9283c9d27d88b362f29f3a1248b2417f149e16f1d979d8a8d72 -->
+
 # Modelos e animações
+
+## Como e quando usar
+
+- **Quando usar:** Quer criar geometria, UV ou animações de modelos Minecraft.
+- **Quando não usar como principal:** Precisa somente de um PNG de textura sem modelo; prefira [minecraft-texture-design](../minecraft-texture-design/SKILL.md).
+- **Como usar:** peça, por exemplo: “Modele uma espada no formato compatível com a edição e versão informadas.” Se o agente aceitar invocação explícita, use `$minecraft-models`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique se o alvo é item/bloco Java, entidade Bedrock ou modelo específico de mod/plugin. Escolha no Blockbench o formato de projeto e exportação correspondente; não assuma que geometria Bedrock é carregada como modelo vanilla Java.
 - Planeje escala, origem, pivôs, hierarquia, UV e atlas de textura antes de animar. Confirme limites e capacidades do formato e da versão, incluindo quais transformações e animações o renderizador suporta.

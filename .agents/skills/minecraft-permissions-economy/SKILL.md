@@ -5,7 +5,20 @@ description: Projete permissões, grupos, economia e transações para servidore
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:895d995b19e1bc94069a2922ee1d97f63fc1fc047d275fde82fe47ff81f624a2 -->
+
 # Permissões e economia
+
+## Como e quando usar
+
+- **Quando usar:** Precisa definir papéis, permissões ou integração com provedor econômico.
+- **Quando não usar como principal:** Quer construir o fluxo visual e transacional de uma loja; prefira [minecraft-shops-economy](../minecraft-shops-economy/SKILL.md).
+- **Como usar:** peça, por exemplo: “Defina permissões e verificação de saldo para os papéis do meu servidor.” Se o agente aceitar invocação explícita, use `$minecraft-permissions-economy`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique software, versão e plugins efetivos. Nodes, herança, contextos, comandos e integração de economia dependem do provedor; confira a documentação correspondente e não invente nodes.
 - Defina papéis por capacidade, escolha padrões mínimos e teste com contas de grupos diferentes. Diferencie acesso visual a um menu da autorização real no servidor; verifique novamente ao executar a ação.

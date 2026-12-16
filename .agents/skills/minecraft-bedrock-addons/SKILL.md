@@ -5,7 +5,20 @@ description: Crie behavior packs, add-ons e scripts para Minecraft Bedrock, incl
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:b91dfd690c56ed5017b4704529b51db04acc3dd7e18f0992db24b60dbf2901d4 -->
+
 # Add-ons Bedrock
+
+## Como e quando usar
+
+- **Quando usar:** Quer montar um add-on Bedrock e seus behavior ou resource packs.
+- **Quando não usar como principal:** O projeto é exclusivamente um plugin Paper Java; prefira [minecraft-paper-plugins](../minecraft-paper-plugins/SKILL.md).
+- **Como usar:** peça, por exemplo: “Crie a estrutura de um add-on Bedrock para a versão que eu informar.” Se o agente aceitar invocação explícita, use `$minecraft-bedrock-addons`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Identifique versão estável ou preview, plataforma e recursos experimentais realmente necessários. Escolha versões de módulos e `min_engine_version` conforme a documentação do alvo, sem copiar valores antigos como padrão universal.
 - Separe behavior pack e resource pack; gere UUIDs distintos para header e módulos, mantenha referências de dependência coerentes e declare o módulo de script e dependências de APIs utilizadas no manifest.

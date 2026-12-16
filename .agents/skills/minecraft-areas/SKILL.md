@@ -5,7 +5,20 @@ description: Implemente áreas, regiões e proteção de ações em servidores M
 <!-- coderabbit-ai-generated:v1 -->
 
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:6e6ed0984f6abf497c9fff235242e72221982e1070272741f27b573e8d5830ee -->
+
 # Áreas e regiões
+
+## Como e quando usar
+
+- **Quando usar:** Precisa definir regiões, limites ou integração de proteção.
+- **Quando não usar como principal:** O pedido é apenas criar uma estrutura visual; prefira [minecraft-building](../minecraft-building/SKILL.md).
+- **Como usar:** peça, por exemplo: “Proteja uma região no Paper usando a versão instalada do WorldGuard.” Se o agente aceitar invocação explícita, use `$minecraft-areas`.
+
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - Defina mundo, forma, limites inclusivos ou exclusivos e ponto de referência. Guarde identificadores de mundo estáveis; compare coordenadas no mesmo mundo e teste bordas, alturas negativas e regiões sobrepostas.
 - Se usar WorldGuard, consulte sua API de consulta espacial e de cálculo de flags para a versão instalada. Proteções, prioridades, membros e bypass dependem do contexto e da integração; não substitua sua avaliação por simples teste de caixa delimitadora.
