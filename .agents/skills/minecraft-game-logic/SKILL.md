@@ -24,7 +24,17 @@ description: Implemente lógica de minigames, partidas, classes, recompensas, co
 
 Ao projetar sistemas para este usuário, consulte a [direção de experiência](../minecraft-plugin-ideas/references/experiencia-original.md), adaptando-a ao sistema solicitado.
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:0bffd9e8d4dbb4ed7b662ca9a5bd4f2aaf9db361c6de95e4f4fd3d6ed2e81749 -->
+
+## Exemplos de sistemas
+
+Para fluxos de viagem, exploração e compra, consulte os [exemplos originais](../minecraft-plugin-ideas/references/exemplos-originais.md).
+
 ## Exemplo: ciclo de arena
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 

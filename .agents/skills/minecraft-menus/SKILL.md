@@ -27,7 +27,17 @@ Ao desenhar o visual de menus para este usuário, siga [a referência de estilo]
 
 <!-- coderabbit-ai-generated-section:v1:533c7f17955fde42ec9b131a98aff806b094513905b9bd5812bfe36ae39b66bb -->
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:dd439fee53abe95171c9a2f363c30b3f00b1e7a148efd6f12b2e335830cd1347 -->
+
+## Exemplo visual e fluxo
+
+Para um menu organizado de destinos, com slots, textos e validações de interação, consulte os [exemplos originais](../minecraft-plugin-ideas/references/exemplos-originais.md).
+
 ## Experiência do projeto
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 Ao integrar menus aos sistemas deste usuário, consulte a [direção de experiência](../minecraft-plugin-ideas/references/experiencia-original.md), sem presumir funcionalidades que ele não tenha pedido.
 

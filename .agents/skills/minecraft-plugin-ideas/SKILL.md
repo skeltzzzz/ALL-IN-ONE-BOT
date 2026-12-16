@@ -19,7 +19,17 @@ description: Crie ideias detalhadas e implementáveis de plugins, modos e sistem
 
 Ao criar ideias para este usuário, consulte a [direção de experiência](references/experiencia-original.md) e desenvolva identidade própria, conforme o escopo pedido.
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:4039ea35f4b9a82b6c58dfb6fff585e746604df12c3ecf0c1827ce05982e8f8f -->
+
+## Exemplos práticos
+
+Para detalhar menus e fluxos, consulte os [exemplos originais](references/exemplos-originais.md) e adapte-os ao projeto solicitado.
+
 ## Exemplos de conceitos
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 
