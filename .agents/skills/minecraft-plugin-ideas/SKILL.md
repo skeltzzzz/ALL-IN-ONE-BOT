@@ -11,7 +11,17 @@ description: Crie ideias detalhadas e implementáveis de plugins, modos e sistem
 - Para cada ideia, descreva objetivo do jogador, ciclo de interação, entrada e saída, progressão, recompensa, limite contra exploração e por que o sistema combina com o servidor. Diferencie inovação de simples troca de tema.
 - Quando pedirem implementação, transforme a ideia escolhida em ações, estados, comandos/menus, permissões, dados persistentes, integrações e critérios observáveis. Marque os valores de balanceamento como sugestões configuráveis, não como regras de Minecraft.
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:ee42bb3a04501651da3ca471ed5e19b49ec5c75fa1d8dfaf6833847527597325 -->
+
+## Direção para este usuário
+
+Ao criar ideias para este usuário, consulte a [direção de experiência](references/experiencia-original.md) e desenvolva identidade própria, conforme o escopo pedido.
+
 ## Exemplos de conceitos
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 - **Contratos de expedição:** o jogador escolhe uma região e recebe três objetivos; conclui antes do prazo para obter uma recompensa. Salve progresso por contrato, evite contar o mesmo evento duas vezes e defina o que ocorre na desconexão.
 - **Oficina comunitária:** jogadores entregam recursos a um projeto coletivo com etapas e barra de progresso. Registre contribuições individuais e distribua a recompensa uma vez por etapa, inclusive após reinício.

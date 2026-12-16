@@ -23,7 +23,17 @@ description: Implemente menus de inventário no Paper ou formulários na Script 
 
 Ao desenhar o visual de menus para este usuário, siga [a referência de estilo](references/estilo-visual.md), salvo quando ele pedir outro estilo. Adapte-a à interface e versão usadas.
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:533c7f17955fde42ec9b131a98aff806b094513905b9bd5812bfe36ae39b66bb -->
+
+## Experiência do projeto
+
+Ao integrar menus aos sistemas deste usuário, consulte a [direção de experiência](../minecraft-plugin-ideas/references/experiencia-original.md), sem presumir funcionalidades que ele não tenha pedido.
+
 ## Exemplo: menu de inventário em Paper 1.21.8
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 

@@ -16,7 +16,17 @@ description: Implemente lógica de minigames, partidas, classes, recompensas, co
 
 <!-- coderabbit-ai-generated-section:v1:1759dfcd66623ca47e1edc9158048a3a5f4f2c6b4cf3dd744171ab2e1dd930c1 -->
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:b7dbc35fd87e9208c3e2bbbc439c9fa0e369763ab8e17874195b36afd3446729 -->
+
+## Direção para este usuário
+
+Ao projetar sistemas para este usuário, consulte a [direção de experiência](../minecraft-plugin-ideas/references/experiencia-original.md), adaptando-a ao sistema solicitado.
+
 ## Exemplo: ciclo de arena
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 Para uma partida isolada, permita `ESPERA → PREPARAÇÃO → ATIVA → ENCERRAMENTO → ESPERA`. Ao atingir o mínimo de jogadores, inicie uma contagem na preparação; se cair abaixo do mínimo, cancele a tarefa e volte à espera. Ao iniciar a partida, bloqueie novas entradas e vincule cada jogador a uma única arena.
 
