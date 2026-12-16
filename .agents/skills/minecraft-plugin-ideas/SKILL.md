@@ -1,0 +1,20 @@
+---
+name: minecraft-plugin-ideas
+description: Crie ideias detalhadas e implementáveis de plugins, modos e sistemas para servidores Minecraft.
+---
+<!-- coderabbit-ai-generated:v1 -->
+
+
+# Ideias de plugins e sistemas
+
+- Identifique o público, edição, versão, estilo de servidor, duração de sessão e restrições de implementação. Se o usuário pedir apenas ideias, não escreva um plugin inteiro; proponha opções distintas que caibam no contexto.
+- Para cada ideia, descreva objetivo do jogador, ciclo de interação, entrada e saída, progressão, recompensa, limite contra exploração e por que o sistema combina com o servidor. Diferencie inovação de simples troca de tema.
+- Quando pedirem implementação, transforme a ideia escolhida em ações, estados, comandos/menus, permissões, dados persistentes, integrações e critérios observáveis. Marque os valores de balanceamento como sugestões configuráveis, não como regras de Minecraft.
+
+## Exemplos de conceitos
+
+- **Contratos de expedição:** o jogador escolhe uma região e recebe três objetivos; conclui antes do prazo para obter uma recompensa. Salve progresso por contrato, evite contar o mesmo evento duas vezes e defina o que ocorre na desconexão.
+- **Oficina comunitária:** jogadores entregam recursos a um projeto coletivo com etapas e barra de progresso. Registre contribuições individuais e distribua a recompensa uma vez por etapa, inclusive após reinício.
+- **Arena com mutações:** a cada rodada o servidor sorteia uma regra de uma lista configurada. Mostre a regra antes da rodada, valide combinações incompatíveis e remova efeitos ao terminar.
+
+Para arquitetura e implementação, combine com as skills de plugins e de lógica de jogo. Os números e temas devem ser ajustados ao servidor.
