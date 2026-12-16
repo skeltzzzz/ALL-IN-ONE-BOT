@@ -12,7 +12,17 @@ description: Formate mensagens, cores, componentes e traduções em Minecraft Ja
 - Em Bedrock, utilize `rawtext` no contexto de comando ou API que o documenta. Não suponha que tags MiniMessage ou sintaxe de componentes Java sejam aceitas.
 - Avalie contraste, legibilidade, ausência de cor e tradução; não dependa apenas de cor para transmitir estado.
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:36774a42c9cb3d1f95dbb2b877f2a679784a2d960fdbaa796b1fd4f9f98b3e92 -->
+
+## Texto de menus
+
+Para nomes e descrições de itens em menus deste usuário, siga a hierarquia de [estilo visual](../minecraft-menus/references/estilo-visual.md), salvo outra preferência explícita.
+
 ## Exemplo: Paper com Adventure MiniMessage
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 Para uma dependência Adventure que forneça MiniMessage e `Placeholder.unparsed`, com `player` válido:
 

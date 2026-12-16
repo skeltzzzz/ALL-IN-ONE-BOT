@@ -15,7 +15,17 @@ description: Implemente menus de inventário no Paper ou formulários na Script 
 
 <!-- coderabbit-ai-generated-section:v1:e6685721907a89e1858d077376f7e5ccef9408e8e2e51f13011d93ef4a4f4109 -->
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:b411725b2604f9c63d313d6a2c33f3311a2cc7cc3c245353b710b71a16b77a32 -->
+
+## Estilo padrão
+
+Ao desenhar o visual de menus para este usuário, siga [a referência de estilo](references/estilo-visual.md), salvo quando ele pedir outro estilo. Adapte-a à interface e versão usadas.
+
 ## Exemplo: menu de inventário em Paper 1.21.8
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 A API Paper 1.21.8 fornece `Inventory#getHolder(false)`. Registre o listener uma vez com `registerEvents(new MenuExemplo(), plugin)` e abra com `player.openInventory(new MenuExemplo().getInventory())`. O exemplo cancela todas as transferências enquanto essa tela estiver aberta; adapte essa política se o menu permitir inventário de jogador.
 
